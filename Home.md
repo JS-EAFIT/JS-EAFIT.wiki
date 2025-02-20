@@ -12,7 +12,7 @@ The purpose of this software is to provide a web platform that allows entreprene
 
 ### 1.2 Scope
 
-The system, provisionally named **EAFOOD**, will be developed as a responsive web application. Its main functionalities include:
+The system, provisionally named **JS EAFIT**, will be developed as a responsive web application. Its main functionalities include:
 - Registration and login for two types of users: sellers and buyers.
 - Management of seller profiles, where they can upload their personal information, products, and images.
 - Integration of a chat system so that buyers can communicate instantly with sellers.
