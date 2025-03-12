@@ -198,5 +198,34 @@ Live Chat Implementation
 
 ![image](https://github.com/user-attachments/assets/9f67671c-6baa-4ffb-a3ec-058f61ed6485)
 
+---
+
+## 5. Mockups
+
+### 5.1 Login 
+![image](https://github.com/user-attachments/assets/ca0356d2-3755-42ba-966d-e4ea5e138189)
+
+### 5.2 Search
+![image](https://github.com/user-attachments/assets/bd9b5f14-959f-4833-a9cb-1f93b9e490da)
+
+### 5.3 Search Results 
+![image](https://github.com/user-attachments/assets/51cc1409-a3b0-46ce-8957-028501e21bb4)
+
+### 5.4 Post Card
+![image](https://github.com/user-attachments/assets/e00fd3ed-2702-43c0-9451-f86ca0c6eabc)
+
+### 5.5 Profile
+![image](https://github.com/user-attachments/assets/efa797f7-9057-47ce-a62a-e09f574fa379)
+
+### 5.6 Saved
+![image](https://github.com/user-attachments/assets/a8bf95a8-9961-4afb-bc5d-71f2018c6b79)
+
+### 5.7 Chat
+![image](https://github.com/user-attachments/assets/7d6d11a9-3edd-4b7b-a20c-8b4830e1a1cd)
+
+
+
+
+
 *This specification will be updated iteratively as the project progresses and new requirements or adjustments are identified based on emerging needs.*
 
