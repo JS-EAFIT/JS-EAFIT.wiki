@@ -195,7 +195,8 @@ Add more specific filters and enhance search accuracy.
 Live Chat Implementation
 
 ## 4.4 Most Recent Meeting:
-![](https://prnt.sc/_Vj3cM2na217)
+
+![image](https://github.com/user-attachments/assets/9f67671c-6baa-4ffb-a3ec-058f61ed6485)
 
 *This specification will be updated iteratively as the project progresses and new requirements or adjustments are identified based on emerging needs.*
 
