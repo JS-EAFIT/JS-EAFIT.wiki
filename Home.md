@@ -149,10 +149,45 @@ Below are at least 20 identified functional requirements:
 - The system shall comply with the university's internal regulations and data protection policies.
 
 ---
+## 4. Architecture & Data
 
-## 4. Project Management
+### 4.1 Deployment Diagram
+![Imagen de WhatsApp 2025-03-11 a las 18 04 35_63e28e19](https://github.com/user-attachments/assets/cdf8c455-a5f5-4b77-ab02-341da4db0dfc)
 
-### 4.1 Current Sprint Activities:
+This deployment diagram represents the system's infrastructure and how its components interact within a cloud environment.
+
+The diagram illustrates the client-server architecture, where:
+
+The Client Device accesses the system via a web browser, running a React frontend styled with Bootstrap CSS over HTTPS.
+The Web Server handles requests using Nginx (serving static files and acting as a proxy) and Django (managing views, templates, APIs, and business logic).
+The Database Server runs PostgreSQL, communicating with the web server via TCP/IP.
+A separate Storage System is used to store media and static files, accessed by the web server.
+
+### 4.2 Component Diagram
+![Imagen de WhatsApp 2025-03-11 a las 18 04 35_c55a77da](https://github.com/user-attachments/assets/1ae9fa84-66f6-41fe-96be-02f83f44fdb4)
+
+This component diagram represents the architecture of a web system based on React (Frontend) and Django (Backend), highlighting the organization and communication between its different layers.
+
+The diagram illustrates how the frontend components (user interface) interact with the backend, which manages business logic and data storage. Communication between both layers is handled through an API layer using Django REST Framework.
+
+Additionally, the data layer represents the models that store information in a PostgreSQL database and a file storage system.
+
+### 4.3 Data Model
+![Imagen de WhatsApp 2025-03-11 a las 18 24 59_77251865](https://github.com/user-attachments/assets/f0fb5e3a-ed23-4d2f-828d-2959577871fa)
+
+This data model represents a marketplace where users can list products and communicate via messages.
+
+Key Entities & Relationships:
+Users (user_id): Stores user info (username, email, etc.).
+Products (product_id): Linked to a seller (seller_id → users), containing details like title, price, and timestamps.
+Chat Messages (message_id): Stores messages with sender_id and receiver_id, both referencing users.
+Users can sell products and exchange messages, enabling a functional marketplace.
+
+---
+
+## 5. Project Management
+
+### 5.1 Current Sprint Activities:
 User Profile Implementation:
 
 Allow sellers and buyers to create and edit their profiles.
@@ -166,7 +201,7 @@ Search and Filtering System:
 Implement a search bar to find products by keywords.
 Add filters by category, price, and location (within the campus).
 
-### 4.2 Challenges Encountered:
+### 5.2 Challenges Encountered:
 User Interface (UI) Design:
 
 Difficulties in creating an intuitive and attractive interface for both types of users.
@@ -182,7 +217,7 @@ Performance:
 
 Problems with application loading speed and server responsiveness, especially as the number of users and products increases.
 
-### 4.3 Upcoming Tasks (Next Sprint):
+### 5.3 Upcoming Tasks (Next Sprint):
 Implementation of Ratings and Reviews System:
 
 Develop functionality for buyers to rate and leave reviews for sellers and their products.
@@ -194,36 +229,40 @@ Search and Filtering System Improvements:
 Add more specific filters and enhance search accuracy.
 Live Chat Implementation
 
-## 4.4 Most Recent Meeting:
+## 5.4 Most Recent Meeting:
 
 ![image](https://github.com/user-attachments/assets/9f67671c-6baa-4ffb-a3ec-058f61ed6485)
 
 ---
 
-## 5. Mockups
+## 6. Mockups
 
-### 5.1 Login 
+### 6.1 Login 
 ![image](https://github.com/user-attachments/assets/ca0356d2-3755-42ba-966d-e4ea5e138189)
 
-### 5.2 Search
+### 6.2 Search
 ![image](https://github.com/user-attachments/assets/bd9b5f14-959f-4833-a9cb-1f93b9e490da)
 
-### 5.3 Search Results 
+### 6.3 Search Results 
 ![image](https://github.com/user-attachments/assets/51cc1409-a3b0-46ce-8957-028501e21bb4)
 
-### 5.4 Post Card
+### 6.4 Post Card
 ![image](https://github.com/user-attachments/assets/e00fd3ed-2702-43c0-9451-f86ca0c6eabc)
 
-### 5.5 Profile
+### 6.5 Profile
 ![image](https://github.com/user-attachments/assets/efa797f7-9057-47ce-a62a-e09f574fa379)
 
-### 5.6 Saved
+### 6.6 Saved
 ![image](https://github.com/user-attachments/assets/a8bf95a8-9961-4afb-bc5d-71f2018c6b79)
 
-### 5.7 Chat
+### 6.7 Chat
 ![image](https://github.com/user-attachments/assets/7d6d11a9-3edd-4b7b-a20c-8b4830e1a1cd)
 
+---
 
+## 7 Video
+
+Link: https://youtu.be/gY0QgJzMZSM
 
 
 
