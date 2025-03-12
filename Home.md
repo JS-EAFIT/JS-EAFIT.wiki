@@ -264,6 +264,13 @@ Live Chat Implementation
 
 Link: https://youtu.be/gY0QgJzMZSM
 
+---
+
+## 8. Repository
+
+Currently, all the branches uploaded by all of us are in this same GitHub organization, each person has their own branch.
+
+![image](https://github.com/user-attachments/assets/872e27eb-096d-45b1-8eb3-5c3f71cf774c)
 
 
 *This specification will be updated iteratively as the project progresses and new requirements or adjustments are identified based on emerging needs.*
