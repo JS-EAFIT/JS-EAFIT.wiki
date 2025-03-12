@@ -150,5 +150,52 @@ Below are at least 20 identified functional requirements:
 
 ---
 
+## 4. Project Management
+
+### 4.1 Current Sprint Activities:
+User Profile Implementation:
+
+Allow sellers and buyers to create and edit their profiles.
+Include relevant fields such as name, profile picture, contact information, and specific details (e.g., field of study for students).
+Product/Service Listing:
+
+Develop functionality for sellers to publish their products or services with descriptions, images, and prices.
+Create a category system to facilitate searching.
+Search and Filtering System:
+
+Implement a search bar to find products by keywords.
+Add filters by category, price, and location (within the campus).
+
+### 4.2 Challenges Encountered:
+User Interface (UI) Design:
+
+Difficulties in creating an intuitive and attractive interface for both types of users.
+Issues with adapting the interface for different mobile devices.
+Image Management:
+
+Problems optimizing the loading and display of product images, affecting application performance.
+Security:
+
+Challenges in implementing robust security measures against potential attacks and fraud.
+Issues with securing users' personal information.
+Performance:
+
+Problems with application loading speed and server responsiveness, especially as the number of users and products increases.
+
+### 4.3 Upcoming Tasks (Next Sprint):
+Implementation of Ratings and Reviews System:
+
+Develop functionality for buyers to rate and leave reviews for sellers and their products.
+Integration of Push Notifications:
+
+Implement push notifications to alert users about new messages, offers, and updates.
+Search and Filtering System Improvements:
+
+Add more specific filters and enhance search accuracy.
+Live Chat Implementation
+
+## 4.4 Most Recent Meeting:
+![](https://prnt.sc/_Vj3cM2na217)
+
 *This specification will be updated iteratively as the project progresses and new requirements or adjustments are identified based on emerging needs.*
 
