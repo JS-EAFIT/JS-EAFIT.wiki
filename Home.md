@@ -198,6 +198,8 @@ Develop functionality for sellers to publish their products or services with des
 Create a category system to facilitate searching.
 Search and Filtering System:
 
+Implement a functional chat for an interaction between registered users/guests.
+
 Implement a search bar to find products by keywords.
 Add filters by category, price, and location (within the campus).
 
