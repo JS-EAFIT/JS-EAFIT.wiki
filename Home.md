@@ -262,13 +262,26 @@ Live Chat Implementation
 
 ---
 
-## 7 Video
+## 7. Video
 
 Link: https://youtu.be/gY0QgJzMZSM
 
 ---
 
-## 8. Repository
+## 9. Corporate Image
+
+Slogan "Hecho para estudiantes, pensado para ti, JSEAFIT"
+
+Logo: ![Captura de pantalla 2025-04-24 102341](https://github.com/user-attachments/assets/6e75d8ed-4343-448a-936f-f9bdef53defe)
+
+Capturas de la integración
+
+![Captura de pantalla 2025-04-24 103226](https://github.com/user-attachments/assets/fb0fb6d0-e2bc-48e0-b79f-3a28e202b563)
+![Captura de pantalla 2025-04-24 103051](https://github.com/user-attachments/assets/f9c89f5a-33f3-4a58-a3e
+![Captura de pantalla 2025-04-24 102947](https://github.com/user-attachments/assets/a92c0542-5fe5-4a6c-8a15-8266610cba13)
+7-119ecb4f1fc3)
+
+## 10. Repository
 
 Currently, all the branches uploaded by all of us are in this same GitHub organization, each person has their own branch.
 
@@ -276,4 +289,6 @@ Currently, all the branches uploaded by all of us are in this same GitHub organi
 
 
 *This specification will be updated iteratively as the project progresses and new requirements or adjustments are identified based on emerging needs.*
+
+
 
